@@ -36,7 +36,7 @@
 		"lint": "eslint --fix",
 		"format": "prettier --write .",
 		"build": "tsc -p tsconfig.build.json",
-		"test": "NODE_OPTIONS='--loader=ts-node/esm' mocha",
+		"test": "mocha",
 		"typedoc": "typedoc src/index.ts --out ./docs && prettier --write ./docs --ignore-path .gitignore"
 	},
 	"dependencies": {
@@ -62,12 +62,19 @@
 		"mongodb-memory-server": "11.3.0",
 		"prettier": "3.10.1",
 		"sinon": "22.1.0",
-		"ts-node": "10.9.2",
+		"tsx": "4.23.15",
 		"typedoc": "0.28.20",
 		"typescript": "6.0.3",
 		"typescript-eslint": "8.72.2"
 	},
+	"allowScripts": {
+		"esbuild": true,
+		"mongodb-memory-server": true
+	},
 	"dependenciesMeta": {
+		"esbuild": {
+			"built": true
+		},
 		"mongodb-memory-server": {
 			"built": true
 		}

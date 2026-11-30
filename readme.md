@@ -1110,8 +1110,8 @@ Please provide us with as much details as possible such as:
 
 #### To turn on logging, please set your DEBUG env variable like so:
 
-- OSX: `DEBUG="agenda:*" ts-node src/index.ts`
-- Linux: `DEBUG="agenda:*" ts-node src/index.ts`
+- OSX: `DEBUG="agenda:*" tsx src/index.ts`
+- Linux: `DEBUG="agenda:*" tsx src/index.ts`
 - Windows CMD: `set DEBUG=agenda:*`
 - Windows PowerShell: `$env:DEBUG = "agenda:*"`
 

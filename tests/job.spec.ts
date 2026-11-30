@@ -1356,7 +1356,7 @@ describe("Job", function () {
         const startService = function () {
           const serverPath = path.join(dirname, "fixtures", "agenda-instance.ts");
           const n = cp.fork(serverPath, [mongoCfg, "daily"], {
-            env: { NODE_OPTIONS: "--loader=ts-node/esm" },
+            env: { NODE_OPTIONS: "--import=tsx" },
           });
 
           n.on("message", receiveMessage);
@@ -1369,7 +1369,7 @@ describe("Job", function () {
       it("Should properly run jobs when defined via an array", (done) => {
         const serverPath = path.join(dirname, "fixtures", "agenda-instance.ts");
         const n = cp.fork(serverPath, [mongoCfg, "daily-array"], {
-          env: { NODE_OPTIONS: "--loader=ts-node/esm" },
+          env: { NODE_OPTIONS: "--import=tsx" },
         });
 
         let ran1 = false;
@@ -1454,7 +1454,7 @@ describe("Job", function () {
         const startService = function () {
           const serverPath = path.join(dirname, "fixtures", "agenda-instance.ts");
           const n = cp.fork(serverPath, [mongoCfg, "define-future-job"], {
-            env: { NODE_OPTIONS: "--loader=ts-node/esm" },
+            env: { NODE_OPTIONS: "--import=tsx" },
           });
 
           n.on("message", receiveMessage);
@@ -1481,7 +1481,7 @@ describe("Job", function () {
         const startService = function () {
           const serverPath = path.join(dirname, "fixtures", "agenda-instance.ts");
           const n = cp.fork(serverPath, [mongoCfg, "define-past-due-job"], {
-            env: { NODE_OPTIONS: "--loader=ts-node/esm" },
+            env: { NODE_OPTIONS: "--import=tsx" },
           });
 
           n.on("message", receiveMessage);
@@ -1494,7 +1494,7 @@ describe("Job", function () {
       it("Should schedule using array of names", (done) => {
         const serverPath = path.join(dirname, "fixtures", "agenda-instance.ts");
         const n = cp.fork(serverPath, [mongoCfg, "schedule-array"], {
-          env: { NODE_OPTIONS: "--loader=ts-node/esm" },
+          env: { NODE_OPTIONS: "--import=tsx" },
         });
 
         let ran1 = false;
@@ -1548,7 +1548,7 @@ describe("Job", function () {
 
         const serverPath = path.join(dirname, "fixtures", "agenda-instance.ts");
         const n = cp.fork(serverPath, [mongoCfg, "now"], {
-          env: { NODE_OPTIONS: "--loader=ts-node/esm" },
+          env: { NODE_OPTIONS: "--import=tsx" },
         });
 
         n.on("message", receiveMessage);
@@ -1660,7 +1660,7 @@ describe("Job", function () {
           path: "./tests/helpers/fork-helper.ts",
           options: {
             env: { DB_CONNECTION: mongoCfg },
-            execArgv: ["--loader", "ts-node/esm"],
+            execArgv: ["--import", "tsx"],
           },
         },
       });
@@ -1704,7 +1704,7 @@ describe("Job", function () {
           path: "./tests/helpers/fork-helper.ts",
           options: {
             env: { DB_CONNECTION: mongoCfg },
-            execArgv: ["--loader", "ts-node/esm"],
+            execArgv: ["--import", "tsx"],
           },
         },
       });
@@ -1748,7 +1748,7 @@ describe("Job", function () {
           path: "./tests/helpers/fork-helper.ts",
           options: {
             env: { DB_CONNECTION: mongoCfg },
-            execArgv: ["--loader", "ts-node/esm"],
+            execArgv: ["--import", "tsx"],
           },
         },
       });
@@ -1793,7 +1793,7 @@ describe("Job", function () {
           path: "./tests/helpers/fork-helper.ts",
           options: {
             env: { DB_CONNECTION: mongoCfg },
-            execArgv: ["--loader", "ts-node/esm"],
+            execArgv: ["--import", "tsx"],
           },
         },
         defaultLockLifetime: 1000,
