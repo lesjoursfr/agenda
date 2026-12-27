@@ -42,30 +42,30 @@
 	"dependencies": {
 		"@lesjoursfr/date": "^3.0.2",
 		"@lesjoursfr/human-interval": "^3.0.2",
-		"cron-parser": "^5.10.5",
+		"cron-parser": "^5.11.0",
 		"debug": "^4.4.3",
 		"luxon": "^3.7.2",
-		"mongodb": "~7.9.0"
+		"mongodb": "~7.10.1"
 	},
 	"devDependencies": {
 		"@eslint/js": "10.0.1",
-		"@tsconfig/node22": "22.0.7",
+		"@tsconfig/node22": "22.0.8",
 		"@types/debug": "4.1.13",
 		"@types/luxon": "3.7.6",
 		"@types/mocha": "10.0.10",
-		"@types/node": "24.19.2",
+		"@types/node": "24.19.5",
 		"@types/sinon": "22.0.2",
-		"eslint": "10.14.0",
-		"eslint-config-prettier": "10.1.8",
-		"globals": "17.14.0",
+		"eslint": "10.17.0",
+		"eslint-config-prettier": "10.2.0",
+		"globals": "17.15.0",
 		"mocha": "12.0.3",
-		"mongodb-memory-server": "11.3.0",
-		"prettier": "3.10.1",
+		"mongodb-memory-server": "11.6.0",
+		"prettier": "3.10.3",
 		"sinon": "22.1.0",
-		"tsx": "4.23.15",
+		"tsx": "4.23.16",
 		"typedoc": "0.28.20",
 		"typescript": "6.0.3",
-		"typescript-eslint": "8.72.2"
+		"typescript-eslint": "8.76.0"
 	},
 	"allowScripts": {
 		"esbuild": true,
@@ -79,5 +79,5 @@
 			"built": true
 		}
 	},
-	"packageManager": "yarn@4.18.1"
+	"packageManager": "yarn@4.19.0"
 }
